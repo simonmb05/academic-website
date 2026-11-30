@@ -6,7 +6,7 @@ title: Simon Morand-Beaulieu, Ph.D., Psy.D.
 superuser: true
 
 # Role/position/tagline
-role: Neuroscientifique cognitiviste
+role: Neuropsychologue pédiatrique & neuroscientifique cognitiviste
 
 # Organizations/Affiliations to show in About widget
 #organizations:
@@ -81,6 +81,6 @@ email: ''
 highlight_name: true
 ---
 
-Je suis un neuroscientifique cognitiviste et je m'intéresse particulièrement à la santé mentale et au neurodéveloppement. De plus, j'ai récemment complété ma formation en neuropsychologie pédiatrique. Je suis titulaire d'un doctorat en neurosciences et d'un autre en psychologie clinique. Mes recherches portent principalement sur les troubles neurodéveloppementaux, avec un intérêt particulier pour l'étude du syndrome de Gilles de la Tourette. Mes travaux récents ont principalement porté sur l'étude du contrôle cognitif chez les enfants présentant le syndrome de Gilles de la Tourette et/ou le TDAH, ainsi que le contrôle des tics via la suppression volontaire des tics et la thérapie comportementale. Je m'intéresse aussi à mieux comprendre l'irritabilité et les crises de colère chez les gens vivant avec le syndrome de Gilles de la Tourette.
+Je suis neuropsychologue pédiatrique et neuroscientifique cognitiviste et je m'intéresse particulièrement à la santé mentale et au neurodéveloppement. Je suis titulaire de deux doctorats: un en neurosciences et un autre en psychologie. Mes recherches portent principalement sur les troubles neurodéveloppementaux, avec un intérêt particulier pour l'étude du syndrome de Gilles de la Tourette. Mes travaux récents ont principalement porté sur l'étude du contrôle cognitif chez les enfants présentant le syndrome de Gilles de la Tourette et/ou le TDAH, ainsi que le contrôle des tics via la suppression volontaire des tics et la thérapie comportementale. Je m'intéresse aussi à mieux comprendre l'irritabilité et les crises de colère chez les gens vivant avec le syndrome de Gilles de la Tourette.
 
 En plus de mes travaux sur le syndrome de Gilles de la Tourette et ses conditions associées, mes autres intérêts de recherche incluent l'étude des processus dyadiques et des relations parents-enfants, dans le but de mieux comprendre comment ces interactions peuvent influencer la santé mentale des enfants et des adolescents.

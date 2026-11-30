@@ -1,2 +1,4 @@
 - id: education
   translation: "Academic Background"
+  -id: work
+  translation: "Professional Experience"
