@@ -84,3 +84,5 @@ highlight_name: true
 I am a pediatric neuropsychologist and cognitive neuroscientist with a strong interest in child mental health and neurodevelopment. I have doctoral degrees in both neuroscience and psychology. My research mostly focuses on neurodevelopmental conditions, with a specific interest in the study of Tourette syndrome. In the past years, my work has focused on studying cognitive control in children with Tourette syndrome and ADHD, as well as tic control through voluntary tic suppression and behavioral therapy. I am also interested in investigating irritability and anger outbursts in Tourette syndrome.
 
 Apart from my work on Tourette syndrome and related conditions, my other interests include the study of how dyadic processes and parent-child interactions may impact child and adolescent mental health.
+
+I currently practice as a pediatric neuropsychologist at the Clinique de développement de la petite enfance (Agir tôt) of Santé Québec Montérégie-Est (RLS Pierre-Boucher), where I conduct neuropsychological assessments in children suspected of presenting with neurodevelopmental disorders.
